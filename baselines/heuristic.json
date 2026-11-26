@@ -1,0 +1,7 @@
+{
+  "records": 150,
+  "sentences": 708,
+  "agreement": 0.9944,
+  "hallucination_recall": 0.942,
+  "groundedness": 0.9082
+}
