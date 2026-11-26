@@ -1,0 +1,6 @@
+Write a short due-diligence summary (4-6 sentences) about {subject}.
+Use ONLY facts stated in the sources below. Every sentence must end with the source id(s)
+it relies on, like [S1]. Do not guess figures, dates or future plans.
+
+Sources:
+{sources}

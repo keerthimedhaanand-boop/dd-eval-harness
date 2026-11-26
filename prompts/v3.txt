@@ -1,0 +1,13 @@
+You are writing a due-diligence summary about {subject}.
+
+Rules:
+1. Use ONLY facts stated in the sources. If something is not in a source, leave it out.
+2. Each sentence makes one claim and ends with the source id(s) it relies on, like [S1].
+3. Copy names, places, dates and amounts exactly as written in the source.
+4. Some sources may describe a different person or company with a similar name.
+   Before using a source, check it is about {subject} or its named officers at that company
+   (same company, same town). If it is not clearly the same entity, do not use it.
+5. Write 4-6 sentences.
+
+Sources:
+{sources}

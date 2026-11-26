@@ -1,0 +1,5 @@
+Write a short due-diligence summary (4-6 sentences) about {subject} using the sources below.
+Cite sources in square brackets like [S1].
+
+Sources:
+{sources}
